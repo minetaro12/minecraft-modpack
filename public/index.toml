@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/create-server.toml"
+hash = "e86499da5abfe9c3e1cc52ebcbc1fda7a171a9f8801dea30826c086e0e182569"
+
+[[files]]
 file = "config/geolosys-common.toml"
 hash = "c992bb7babc19e6ad9f28f9bb0f681b55e67ab00dbc600a19785327e6be66232"
 
