@@ -1,4 +1,4 @@
-name = "modpack-v7"
+name = "modpack-v8"
 author = "minetaro12"
 version = "1.0.0"
 pack-format = "packwiz:1.1.0"
@@ -6,8 +6,8 @@ pack-format = "packwiz:1.1.0"
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "0b1e8fdfb345b751642cdc501825de0c984e338b6ee42a678d9cb3b799185210"
+hash = "7b81c9e9d9e6e21a9865a2dded0dfd77e7683d679b98fe5b0114eaed9a31f17e"
 
 [versions]
 minecraft = "1.21.1"
-neoforge = "21.1.265"
+neoforge = "21.1.269"
