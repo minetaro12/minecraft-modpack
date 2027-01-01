@@ -1,7 +1,7 @@
 {
     "name": "minecraft-modpack",
     // Update to today's date
-    "compatibility_date": "2026-10-11",
+    "compatibility_date": "2027-01-01",
     "assets": {
         "directory": "./public",
     },
