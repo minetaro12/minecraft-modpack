@@ -280,11 +280,6 @@ hash = "a9cfeaf374999ad2fd984f3a57c2b0f638b9b7da906f3ed8295311aca30c6af3"
 metafile = true
 
 [[files]]
-file = "mods/libipn.pw.toml"
-hash = "0d2a00252d64ed7d2d9b19994f7accb780304be61f3903d36e810714b414c6cb"
-metafile = true
-
-[[files]]
 file = "mods/lootr.pw.toml"
 hash = "3007a93d57ed086b0b9edb4e486afd00f35113cb06fda44fea6724afc6074b8c"
 metafile = true
