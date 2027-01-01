@@ -300,11 +300,6 @@ hash = "ea216db4f83ab5b784865c18848f928235f2a9e2e3a73171de73f7ae672cc7e9"
 metafile = true
 
 [[files]]
-file = "mods/mekanism-guide-book.pw.toml"
-hash = "bdaad94e1292adf29d7fb9e4fab501525f6c1ec1d136073d09147c7f5907e1a5"
-metafile = true
-
-[[files]]
 file = "mods/mekanism-tools.pw.toml"
 hash = "c015d5962f213e02a3629ada95a6b3f90cd70ce0c5eb019b0e8ac15e44ba44fa"
 metafile = true
@@ -318,6 +313,10 @@ metafile = true
 file = "mods/mekanism_extra.pw.toml"
 hash = "3bd1223c8be0d1b64cadfc44f0eb349c04c9ebeb9acea6dd4c9fd1a232a1b060"
 metafile = true
+
+[[files]]
+file = "mods/mekanists_guide-0.1.0.jar"
+hash = "f1cc87c968dc0d011c21990978ff90590a6633da029e3ced15b1dcd795d8116b"
 
 [[files]]
 file = "mods/mezzconfig.pw.toml"
