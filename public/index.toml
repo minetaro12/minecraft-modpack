@@ -306,11 +306,6 @@ hash = "bdaad94e1292adf29d7fb9e4fab501525f6c1ec1d136073d09147c7f5907e1a5"
 metafile = true
 
 [[files]]
-file = "mods/mekanism-ponders.pw.toml"
-hash = "0fe6fc9c9856e71a16d7dd2402e03405cdc6faf9200c88c2425059da136659ee"
-metafile = true
-
-[[files]]
 file = "mods/mekanism-tools.pw.toml"
 hash = "c015d5962f213e02a3629ada95a6b3f90cd70ce0c5eb019b0e8ac15e44ba44fa"
 metafile = true
