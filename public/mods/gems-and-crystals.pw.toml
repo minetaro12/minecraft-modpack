@@ -1,13 +1,13 @@
-name = "Gems and Crystals"
-filename = "gemsandcrystals-1.4.7-forge+1.21.1.jar"
+name = "Gems and Crystals Mod"
+filename = "gemsandcrystals-1.4.7-neoforge+1.21.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/5NjD5clD/versions/jj36S2aS/gemsandcrystals-1.4.7-forge%2B1.21.1.jar"
-hash-format = "sha512"
-hash = "ef1ce5f54ed39838f4ba1e210fd541bd3112fff5ddea6c5a558e460765b98bfb332b1532678601d0d802ad094b3fb2f0d987142d561ef45412f875feca8c0db7"
+hash-format = "sha1"
+hash = "e565fb66c606b04f8422c1143fcc27157c360b8a"
+mode = "metadata:curseforge"
 
 [update]
-[update.modrinth]
-mod-id = "5NjD5clD"
-version = "jj36S2aS"
+[update.curseforge]
+file-id = 8169865
+project-id = 334162
