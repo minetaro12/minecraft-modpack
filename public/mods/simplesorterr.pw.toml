@@ -1,0 +1,13 @@
+name = "SimplesorterR"
+filename = "SimpleSorterR-1.21.1-Sophisticated-Edition-3.6.4.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/6iAdBiSB/versions/XwPryKQR/SimpleSorterR-1.21.1-Sophisticated-Edition-3.6.4.jar"
+hash-format = "sha512"
+hash = "e7acddcc0addea828b73f1a09cb2e235f149e6aeaba8b353c75d5b1f81552285aa9066044f51bc4ea16a67042ceb425c73af51204a5b4cffb50181a4d6559fd0"
+
+[update]
+[update.modrinth]
+mod-id = "6iAdBiSB"
+version = "XwPryKQR"

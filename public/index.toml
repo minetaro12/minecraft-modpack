@@ -221,11 +221,6 @@ hash = "fb7c46ad2250381ea95f4a606032036d512f16791378dd92c08a9981dd43319f"
 metafile = true
 
 [[files]]
-file = "mods/inventory-profiles-next.pw.toml"
-hash = "ab503e89461dff879ee793253e173625b6ab868f570a371323ef725e567cf5ea"
-metafile = true
-
-[[files]]
 file = "mods/iris.pw.toml"
 hash = "db1c1e6382878b78e994dba1b9026935f8d1c5ca685c89d2437858e0a0dcab58"
 metafile = true
@@ -298,11 +293,6 @@ metafile = true
 [[files]]
 file = "mods/mekanism-additions.pw.toml"
 hash = "c05acee9513dd19f732833a22605f34cb652822990c67e74077e729913c79ca9"
-metafile = true
-
-[[files]]
-file = "mods/mekanism-covers.pw.toml"
-hash = "8330f1d99526fb1952ca5bc3b524f65bf12295a7795803e4c7024d51dbe21df1"
 metafile = true
 
 [[files]]
@@ -393,6 +383,11 @@ metafile = true
 [[files]]
 file = "mods/searchables.pw.toml"
 hash = "ce9ddada6ffd55a512149cc474c6a453281a997a5fdf1b7b4a2cc73f875e704a"
+metafile = true
+
+[[files]]
+file = "mods/simplesorterr.pw.toml"
+hash = "a7427b1bf7795f39762035c89dd739d68a42ed2ffb7ffd3b295534fc784323a4"
 metafile = true
 
 [[files]]
