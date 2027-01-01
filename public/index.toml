@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/prometheus_exporter-server.toml"
+hash = "7196f6c6201619acf8bae4ac474daa4316c5802b84d77db8efee1c985b8ced16"
+
+[[files]]
 file = "fast-leaf-decay.pw.toml"
 hash = "f853183f8181bea559135ed17e22eb62658c23603a89d95908eb036680a437dc"
 metafile = true
