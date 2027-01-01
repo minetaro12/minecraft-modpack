@@ -1,0 +1,13 @@
+name = "Buddycards"
+filename = "buddycards-1.21.1-5.2.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/GGGjHC5t/versions/cKjNvMym/buddycards-1.21.1-5.2.2.jar"
+hash-format = "sha512"
+hash = "9b08ed4d93e47fe0c17b5dc371e93b480bedc5efafcb1ce89ac3929213a56589e36bb00c7bb3b86b1ad1eb396f565d7b1fb60c3d8cc19ec45a367d6f4e42e413"
+
+[update]
+[update.modrinth]
+mod-id = "GGGjHC5t"
+version = "cKjNvMym"

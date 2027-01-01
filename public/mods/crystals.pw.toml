@@ -1,0 +1,13 @@
+name = "Crystals"
+filename = "crystals-neoforge-1.2.3p.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/XiL4u4VY/versions/mutuZBZx/crystals-neoforge-1.2.3p.jar"
+hash-format = "sha512"
+hash = "94509af9f5284d73710813c5b988c9b6543a60d0af2f9785a667e5870a2019e983768457b39f969a63ab8c69cf39736c03dcc7a242fa378610be3abfe21e8104"
+
+[update]
+[update.modrinth]
+mod-id = "XiL4u4VY"
+version = "mutuZBZx"

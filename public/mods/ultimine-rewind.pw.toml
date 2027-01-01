@@ -1,0 +1,13 @@
+name = "FTB Ultimine Rewind"
+filename = "ultimine_rewind-2.1.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/FTUEqY9e/versions/iUN2fq6F/ultimine_rewind-2.1.1.jar"
+hash-format = "sha512"
+hash = "b96373f5a0631a1c94fd64a3d8c8bef2c29e7118a52018273a7032b11ad47d27b42e65b7d204a73c22c3a7f2c1e9b445ced966a741ca46df442d0c19cece39b0"
+
+[update]
+[update.modrinth]
+mod-id = "FTUEqY9e"
+version = "iUN2fq6F"

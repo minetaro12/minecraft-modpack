@@ -1,0 +1,13 @@
+name = "Crystalcraft Unlimited"
+filename = "Crystalcraft 1.21.1 Potassium and Lithium Update.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/JYgaA74n/versions/ltEckNLq/Crystalcraft%201.21.1%20Potassium%20and%20Lithium%20Update.jar"
+hash-format = "sha512"
+hash = "429dda43bacca7eb34060ad92cf33b161e38b57313803753a8047ac8cb9cb5a0097ad1f9f2da368b8637ddbaf2b34a6a6444eef95c2f5458febebb8e1eda217d"
+
+[update]
+[update.modrinth]
+mod-id = "JYgaA74n"
+version = "ltEckNLq"

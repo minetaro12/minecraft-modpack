@@ -1,0 +1,13 @@
+name = "New Ores and Armors"
+filename = "NewOresAndArmors-neoforge-1.21.1-7.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/7IUV1SeI/versions/UHBsYXyF/NewOresAndArmors-neoforge-1.21.1-7.0.0.jar"
+hash-format = "sha512"
+hash = "e75e2e51024096c5b4ce0c4e3394158b60e486f8f5bb21bb62b4bc94c4a3d819c5ee101dc06f85f85981dc90c69f8670ba9b5b43c96b20b717e96109f540dc42"
+
+[update]
+[update.modrinth]
+mod-id = "7IUV1SeI"
+version = "UHBsYXyF"

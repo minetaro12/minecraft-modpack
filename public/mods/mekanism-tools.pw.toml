@@ -1,0 +1,13 @@
+name = "Mekanism Tools"
+filename = "MekanismTools-1.21.1-10.7.20.86.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/tqQpq1lt/versions/ew3G6fMv/MekanismTools-1.21.1-10.7.20.86.jar"
+hash-format = "sha512"
+hash = "9305b9be7bebbe2305484e4b11d3c6f559becccb4e2ff32f1bff0a9f6386c9d102e518f13d81ab533c39ef41b93baa7210d4c0a5566133e6b47c8b28d77bdcc1"
+
+[update]
+[update.modrinth]
+mod-id = "tqQpq1lt"
+version = "ew3G6fMv"

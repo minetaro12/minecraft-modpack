@@ -1,0 +1,13 @@
+name = "Mekanism Additions"
+filename = "MekanismAdditions-1.21.1-10.7.20.86.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/a6F3uASn/versions/22AY7AkC/MekanismAdditions-1.21.1-10.7.20.86.jar"
+hash-format = "sha512"
+hash = "b1c257dd19a1584b6136c2a2ed09fdb7e4ad1de52c42459d9ea037ea5e1d884a01d5778d76c532f491e7d839716ed55d9d3ecccc5553ee8ef91cfd44a1636a3f"
+
+[update]
+[update.modrinth]
+mod-id = "a6F3uASn"
+version = "22AY7AkC"

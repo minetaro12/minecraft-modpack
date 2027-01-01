@@ -1,0 +1,13 @@
+name = "More Ores More Gems"
+filename = "momg-1.1.9-release-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/7q30ZETU/versions/cNuWwGUp/momg-1.1.9-release-neoforge-1.21.1.jar"
+hash-format = "sha512"
+hash = "02da715b42e2ef2ca876cc837f60b918c244faa5f0dcc4db334047ae6c254a90c46cb3c92fc2fbdc5e98c4a6db7f73bb6563b88d6ce10d6da289860e4257f71a"
+
+[update]
+[update.modrinth]
+mod-id = "7q30ZETU"
+version = "cNuWwGUp"

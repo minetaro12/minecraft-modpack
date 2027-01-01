@@ -1,0 +1,13 @@
+name = "AllTheLeaks (Memory Leak Fix)"
+filename = "alltheleaks-2.0.0-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "1f4b2a957a63b04791c238734a6bdaa714d79251"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10671851
+project-id = 1091339

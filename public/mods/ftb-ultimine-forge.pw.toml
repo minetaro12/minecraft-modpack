@@ -1,0 +1,13 @@
+name = "FTB Ultimine (NeoForge)"
+filename = "ftb-ultimine-neoforge-2101.1.17.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "ed37944a71b80bba3c65558cbbb83b88a65ec5ec"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10522236
+project-id = 386134
