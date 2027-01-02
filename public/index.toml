@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/ftbultimine-server.snbt"
+hash = "add522875ea3c3756992b5f6d5dbbaea3bf307d5534178d48a68a95774f0f3ec"
+
+[[files]]
 file = "config/prometheus_exporter-server.toml"
 hash = "7196f6c6201619acf8bae4ac474daa4316c5802b84d77db8efee1c985b8ced16"
 
